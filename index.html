@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ituri Musique</title>
+<meta name="claude:search" content="Blog sur la scène musicale de l’Ituri (RDC). Il présente des fiches d’artistes (El Dan Dorado, Saimon Cornel, LB3 Tate, Balca LS Sheguey, Jeune Soldat, Jiro Kams), le classement des abonnés, les chiffres de leurs clips, leurs punchlines, des interviews et des jeux. Style noir et blanc, comme un magazine de musique urbaine.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#000;--fg:#fff;--mute:#a6a6a6;--line:#333;--inv-bg:#fff;--inv-fg:#000;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#fff;--fg:#000;--mute:#555;--line:#ccc;--inv-bg:#000;--inv-fg:#fff;color-scheme:light}}
+:root[data-theme="dark"]{--bg:#000;--fg:#fff}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 1rem/1.6 "Work Sans",system-ui,sans-serif}
+h1,h2{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;line-height:1;margin:0}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);padding:14px 0}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-family:Anton,Impact,sans-serif;font-size:1.3rem;text-transform:uppercase}
+.brand img{width:44px;height:44px;border-radius:50%}
+nav{display:flex;gap:16px;flex-wrap:wrap;font-size:.9rem}
+nav a{color:var(--mute);text-decoration:none}
+nav a:hover,nav a:focus-visible{color:var(--fg);text-decoration:underline}
+.hero{padding:56px 0 48px;display:grid;gap:24px}
+.hero h1{font-size:clamp(3.2rem,15vw,8rem)}
+.hero p{max-width:46ch;color:var(--mute);margin:0}
+section{padding:44px 0;border-top:1px solid var(--line)}
+h2{font-size:2.2rem;margin-bottom:6px}
+.sub{color:var(--mute);margin:0 0 20px;font-size:.92rem}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;min-width:700px}
+th,td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line)}
+th{font-weight:600;color:var(--mute);font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+td.rk{font-family:Anton,Impact,sans-serif;font-size:1.3rem;width:48px}
+.tag{display:inline-block;background:var(--inv-bg);color:var(--inv-fg);padding:2px 8px;font-size:.75rem;font-weight:600}
+.quote{background:var(--inv-bg);color:var(--inv-fg);padding:28px;margin:0}
+.quote p{font-family:Anton,Impact,sans-serif;font-size:clamp(1.5rem,5vw,2.4rem);line-height:1.15;margin:0 0 12px;text-transform:uppercase}
+.quote footer{border:0;padding:0;font-size:.9rem}
+.qa{border-left:3px solid var(--fg);padding-left:16px;margin:0 0 18px}
+.qa b{display:block}
+.qa span{color:var(--mute)}
+.quiz{border:1px solid var(--line);padding:20px}
+.quiz button{display:block;width:100%;text-align:left;margin-top:10px;padding:12px 14px;background:transparent;color:var(--fg);border:1px solid var(--fg);font:inherit;cursor:pointer}
+.quiz button:hover{background:var(--inv-bg);color:var(--inv-fg)}
+.quiz button:focus-visible,nav a:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+.quiz button.ok{background:var(--inv-bg);color:var(--inv-fg);font-weight:600}
+#res{min-height:1.6em;margin:12px 0 0;font-weight:600}
+.note{font-size:.85rem;color:var(--mute)}
+.arts{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.art{border:1px solid var(--line);padding:18px}
+.art h3{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:1.5rem;text-transform:uppercase;margin:0 0 4px}
+.art .city{color:var(--mute);font-size:.85rem;margin:0 0 10px}
+.art p{margin:0 0 8px;font-size:.95rem}
+footer.site{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-size:.9rem}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="brand"><img src="data:image/jpeg;base64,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" alt="Logo Ituri Musique">Ituri Musique</div>
+<nav aria-label="Rubriques"><a href="#artistes">Artistes</a><a href="#abonnes">Abonnés</a><a href="#clips">Clips</a><a href="#punchlines">Punchlines</a><a href="#interview">Interview</a><a href="#jeux">Jeux</a></nav>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<h1>La musique de l’Ituri en chiffres et en mots</h1>
+<p>Les abonnés, les vues, les punchlines et les rencontres avec les artistes de chez nous. Mis à jour chaque mois.</p>
+</div>
+
+<section id="artistes">
+<h2>Les artistes</h2>
+<p class="sub">Six voix de Bunia et de l’Ituri, d’après la presse locale.</p>
+<div class="arts">
+<div class="art"><h3>El Dan Dorado</h3><p class="city">Daniel Balinda, Bunia</p><p><span class="tag">Champion national</span></p><p>Vainqueur de Vodacom Best of the Best 2026, finale du 26 septembre à Kinshasa, avec 29 points sur 30.</p><p>Premier concert solo le 22 février au complexe scolaire La Racine, plus de 1 200 spectateurs. Titres : Mazarau, Bozui, Alléluia.</p><p>Titre mis en avant sur sa page : Na Bonga.</p><p><a href="https://www.facebook.com/profile.php?id=61592833151998" target="_blank" rel="noopener" style="color:inherit">Sa page Facebook</a> : 22 K abonnés (au 11 décembre 2026).</p><p><a href="https://www.youtube.com/@eldanofficiel9879" target="_blank" rel="noopener" style="color:inherit">Sa chaîne YouTube</a> : 18,6 K abonnés.</p><p><a href="https://www.instagram.com/eldan.dorado" target="_blank" rel="noopener" style="color:inherit">Son Instagram</a> : 599 abonnés.</p><p><a href="https://www.tiktok.com/@el_dan_dorado" target="_blank" rel="noopener" style="color:inherit">Son TikTok</a> : 170,2 K abonnés.</p></div>
+<div class="art"><h3>Saimon Cornel</h3><p class="city">Bunia, rappeur, chanteur, compositeur et interprète</p><p>Son public l’appelle « Le Roi de la musique iturienne ».</p><p>Concert au stade moderne de Kindia le 19 avril 2026, plus de 15 000 spectateurs selon la presse. Les chiffres varient selon les médias.</p><p><a href="https://www.facebook.com/profile.php?id=61551068202051&locale=fr_FR" target="_blank" rel="noopener" style="color:inherit">Sa page Facebook</a> : 12 K abonnés (au 11 décembre 2026).</p><p><a href="https://www.youtube.com/@saimoncornel9740" target="_blank" rel="noopener" style="color:inherit">Sa chaîne YouTube</a> : 25,3 K abonnés.</p><p><a href="https://www.instagram.com/saimoncornel" target="_blank" rel="noopener" style="color:inherit">Son Instagram</a> : 2 185 abonnés.</p><p><a href="https://www.tiktok.com/@saimoncornel01" target="_blank" rel="noopener" style="color:inherit">Son TikTok</a> : 209,5 K abonnés.</p></div>
+<div class="art"><h3>LB3 Tate</h3><p class="city">LB3 Tate Gerero, chanteur, de Bunia, vit à Kinshasa</p><p>Beaucoup de mélomanes le considèrent comme la « légende » de la musique iturienne.</p><p><a href="https://www.facebook.com/lb3tategerero" target="_blank" rel="noopener" style="color:inherit">Sa page Facebook</a> : 26 K abonnés (au 11 décembre 2026).</p><p><a href="https://www.youtube.com/@LB3TATEGERERO" target="_blank" rel="noopener" style="color:inherit">Sa chaîne YouTube</a> : 13,3 K abonnés.</p><p><a href="https://www.instagram.com/lb3_tate" target="_blank" rel="noopener" style="color:inherit">Son Instagram</a> : 9 664 abonnés.</p><p><a href="https://www.tiktok.com/@lb3tategerero" target="_blank" rel="noopener" style="color:inherit">Son TikTok</a> : 85,9 K abonnés.</p></div>
+<div class="art"><h3>Balca LS Sheguey</h3><p class="city">Bunia, rappeur, chanteur et écrivain</p><p>L’un des rappeurs qui se réclament parmi les meilleurs de Bunia. Invité au premier concert d’El Dan Dorado.</p><p>Titre mis en avant sur sa page : Si je savais.</p><p><a href="https://www.facebook.com/profile.php?id=100063856549720" target="_blank" rel="noopener" style="color:inherit">Sa page Facebook</a> : 27 K abonnés (au 11 décembre 2026).</p><p><a href="https://www.youtube.com/@balcals9650" target="_blank" rel="noopener" style="color:inherit">Sa chaîne YouTube</a> : 23,5 K abonnés.</p><p><a href="https://www.instagram.com/balcals_sheguey" target="_blank" rel="noopener" style="color:inherit">Son Instagram</a> : 4 863 abonnés.</p><p><a href="https://www.tiktok.com/@balcalssheguey" target="_blank" rel="noopener" style="color:inherit">Son TikTok</a> (compte « balca ls sheguey Fans », à confirmer) : 144,9 K abonnés.</p></div>
+<div class="art"><h3>Jeune Soldat</h3><p class="city">Bunia, rap</p><p>Figure du rap de Bunia, connu pour son battle musical face à Saimon Cornel, le 23 février 2025.</p><p><a href="https://www.facebook.com/profile.php?id=100064039835572" target="_blank" rel="noopener" style="color:inherit">Sa page Facebook</a> : 42 K abonnés (au 11 décembre 2026), le plus suivi du classement.</p><p><a href="https://www.youtube.com/@jeunesoldatofficiel8651" target="_blank" rel="noopener" style="color:inherit">Sa chaîne YouTube</a> : 13,9 K abonnés.</p><p><a href="https://www.instagram.com/jeune_soldat_officiel" target="_blank" rel="noopener" style="color:inherit">Son Instagram</a> : 1 794 abonnés.</p><p><a href="https://www.tiktok.com/@jeunesoldatofficiel" target="_blank" rel="noopener" style="color:inherit">Son TikTok</a> : 171,4 K abonnés.</p></div>
+<div class="art"><h3>Jiro Kams</h3><p class="city">Bunia, artiste musicien</p><p>Jeune talent cité pour ses morceaux sans polémique ni clash. Invité au premier concert d’El Dan Dorado.</p><p><a href="https://www.facebook.com/profile.php?id=100064590406345" target="_blank" rel="noopener" style="color:inherit">Sa page Facebook</a> : 7,1 K abonnés (au 11 décembre 2026).</p><p><a href="https://www.youtube.com/@jirokamsofficiel" target="_blank" rel="noopener" style="color:inherit">Sa chaîne YouTube</a> : 12 K abonnés.</p><p><a href="https://www.instagram.com/jiro_kams" target="_blank" rel="noopener" style="color:inherit">Son Instagram</a> : 2 000 abonnés.</p><p><a href="https://www.tiktok.com/@jirokams" target="_blank" rel="noopener" style="color:inherit">Son TikTok</a> : 122,1 K abonnés.</p></div>
+</div>
+<p class="note">Sources : La Voix de l’Ituri, Bunia Actualité, Canal Révélation, Kimfumu, iturionline.net.</p>
+</section>
+
+<section id="abonnes">
+<h2>Classement des abonnés</h2>
+<p class="sub">Classement selon le total des abonnés sur YouTube, Facebook, Instagram et TikTok.</p>
+<div class="scroll"><table>
+<thead><tr><th>#</th><th>Artiste</th><th class="n">YouTube</th><th class="n">Facebook</th><th class="n">Instagram</th><th class="n">TikTok</th><th class="n">Total</th></tr></thead>
+<tbody>
+<tr><td class="rk">1</td><td>Saimon Cornel</td><td class="n">25,3 K</td><td class="n">12 K</td><td class="n">2 185</td><td class="n">209,5 K</td><td class="n"><strong>249 K</strong></td></tr>
+<tr><td class="rk">2</td><td>Jeune Soldat</td><td class="n">13,9 K</td><td class="n">42 K</td><td class="n">1 794</td><td class="n">171,4 K</td><td class="n"><strong>229 K</strong></td></tr>
+<tr><td class="rk">3</td><td>El Dan Dorado</td><td class="n">18,6 K</td><td class="n">22 K</td><td class="n">599</td><td class="n">170,2 K</td><td class="n"><strong>211 K</strong></td></tr>
+<tr><td class="rk">4</td><td>Balca LS Sheguey *</td><td class="n">23,5 K</td><td class="n">27 K</td><td class="n">4 863</td><td class="n">144,9 K</td><td class="n"><strong>200 K</strong></td></tr>
+<tr><td class="rk">5</td><td>Jiro Kams</td><td class="n">12 K</td><td class="n">7,1 K</td><td class="n">2 000</td><td class="n">122,1 K</td><td class="n"><strong>143 K</strong></td></tr>
+<tr><td class="rk">6</td><td>LB3 Tate</td><td class="n">13,3 K</td><td class="n">26 K</td><td class="n">9 664</td><td class="n">85,9 K</td><td class="n"><strong>135 K</strong></td></tr>
+
+
+
+
+
+
+
+
+
+
+
+
+</tbody></table></div>
+<p class="note">Total = YouTube + Facebook + Instagram + TikTok, chiffres relevés le 11 décembre 2026 et arrondis. * Pour Balca LS Sheguey, le compte TikTok relevé s’appelle « balca ls sheguey Fans » : son caractère officiel reste à confirmer.</p>
+</section>
+
+<section id="clips">
+<h2>Les chiffres des clips</h2>
+<p class="sub">Les clips les plus regardés, vues relevées sur YouTube le 11 décembre 2026 (arrondies par YouTube).</p>
+<div class="scroll"><table>
+<thead><tr><th>Titre</th><th>Artiste</th><th class="n">Vues</th><th class="n">Publié</th></tr></thead>
+<tbody>
+<tr><td>S’ils savaient <span class="tag">N°1</span></td><td>Saimon Cornel</td><td class="n">110 K</td><td class="n">il y a 1 an</td></tr>
+<tr><td>Yaka (feat. Samarino)</td><td>Balca LS Sheguey</td><td class="n">104 753</td><td class="n">il y a 1 an</td></tr>
+<tr><td>Miko Occupé</td><td>Jiro Kams</td><td class="n">87 K</td><td class="n">il y a 1 an</td></tr>
+<tr><td>Bordure</td><td>LB3 Tate</td><td class="n">86 K</td><td class="n">il y a 3 mois</td></tr>
+<tr><td>Njo si fa djé ?</td><td>Jiro Kams</td><td class="n">77 K</td><td class="n">il y a 1 an</td></tr>
+<tr><td>Envoûtement (feat. Gaz Mawete)</td><td>LB3 Tate</td><td class="n">49 K</td><td class="n">il y a 13 jours</td></tr>
+<tr><td>Mokonzi</td><td>Jeune Soldat</td><td class="n">29 K</td><td class="n">il y a 3 mois</td></tr>
+<tr><td>J’suis mal (reprise)</td><td>El Dan Dorado</td><td class="n">16 908</td><td class="n">il y a 4 ans</td></tr>
+
+
+
+</tbody></table></div>
+</section>
+
+<section id="punchlines">
+<h2>Mots percutants</h2>
+<p class="sub">Une phrase courte, son artiste, et ce qu’elle veut dire.</p>
+<figure class="quote" style="margin:0">
+<p>Ta punchline ici, une ou deux lignes</p>
+<footer>Artiste exemple, titre de la chanson</footer>
+</figure>
+<p>Écris ici ton explication : le sens de la phrase, le contexte, pourquoi elle marque.</p>
+</section>
+
+<section id="interview">
+<h2>Interview</h2>
+<p class="sub">Un artiste, cinq questions.</p>
+<div class="qa"><b>Comment as-tu commencé la musique ?</b><span>Réponse de l’artiste.</span></div>
+<div class="qa"><b>Qui t’inspire le plus ?</b><span>Réponse de l’artiste.</span></div>
+<div class="qa"><b>Quel est ton prochain projet ?</b><span>Réponse de l’artiste.</span></div>
+<div class="qa"><b>Quel conseil donnes-tu aux jeunes ?</b><span>Réponse de l’artiste.</span></div>
+</section>
+
+<section id="jeux">
+<h2>Jeux</h2>
+<p class="sub">Devine l’artiste grâce à la punchline.</p>
+<div class="quiz">
+<b>« Phrase exemple à remplacer par une vraie punchline »</b>
+<div id="opts"></div>
+<p id="res" aria-live="polite"></p>
+</div>
+</section>
+</main>
+<footer class="site"><div class="wrap">Ituri Musique. Suis-nous sur Facebook, Instagram et TikTok.</div></footer>
+<script>
+var answer="Artiste exemple 1",choices=["Artiste exemple 1","Artiste exemple 2","Artiste exemple 3"];
+var o=document.getElementById("opts"),r=document.getElementById("res");
+choices.forEach(function(c){var b=document.createElement("button");b.type="button";b.textContent=c;
+b.onclick=function(){if(c===answer){b.className="ok";r.textContent="Bravo, c’est la bonne réponse !"}else{r.textContent="Pas tout à fait, essaie encore."}};
+o.appendChild(b)});
+</script>
+</body>
+</html>
