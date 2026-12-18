@@ -1,0 +1,36 @@
+name: Chiffres YouTube
+
+on:
+  schedule:
+    - cron: "0 4 * * *" # chaque jour à 6 h, heure de Bunia
+  workflow_dispatch: # bouton « Run workflow » pour lancer le relevé à la main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: chiffres-youtube
+  cancel-in-progress: false
+
+jobs:
+  releve:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Relever les chiffres YouTube
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: node scripts/chiffres-youtube.mjs index.html
+      - name: Publier s'il y a du nouveau
+        run: |
+          if git diff --quiet; then
+            echo "Aucun changement."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898729+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Chiffres YouTube du $(TZ=Africa/Lubumbashi date +%d/%m/%Y)"
+          git push
