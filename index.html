@@ -210,17 +210,21 @@ footer.site{padding:40px 0 calc(40px + env(safe-area-inset-bottom,0))}
 </div></section>
 
 <section id="clips"><div class="wrap">
-<div class="h2"><h2>Les chiffres des clips</h2><p>Les clips les plus regardés sur YouTube, vues relevées le 11 décembre 2026, celles de MC Aka 47 le 18 décembre 2026 (YouTube arrondit certains chiffres).</p></div>
+<div class="h2"><h2>Les chiffres des clips</h2><p>Les clips les plus regardés sur YouTube, vues relevées le 18 décembre 2026 (le 11 décembre pour Jiro Kams, Jeune Soldat et El Dan Dorado). YouTube arrondit les chiffres. Seuls les clips sont classés : les audios, visualisers, vidéos lyrics et remix sans clip n’y figurent pas.</p></div>
 <ol class="clips" id="clipsl"></ol>
 </div></section>
 
 <section id="mots"><div class="wrap">
-<div class="h2"><h2>Mots percutants</h2><p>Le message d’une chanson, expliqué avec nos mots. Nous ne recopions pas les paroles.</p></div>
+<div class="h2"><h2>Mots percutants</h2><p>Une phrase forte, tirée de la chanson d’un artiste de l’Ituri : un court extrait, puis son message expliqué avec nos mots. Nous ne publions jamais les paroles complètes.</p></div>
 <figure class="quote">
 <span class="guill" aria-hidden="true">“</span>
 <p>La fierté de l’Ituri</p>
 <footer><span>Saimon Cornel</span>, « S’ils savaient »</footer>
 </figure>
+<blockquote class="extrait">
+<p class="kw">« Je chuchote toujours, jour et nuit, comme Beyoncé. Maman, j’ai toujours dit que l’Ituri resterait la meilleure province. »</p>
+<small>Extrait de « S’ils savaient ».</small>
+</blockquote>
 <p class="pl-txt">Dans « S’ils savaient », Saimon Cornel exprime sa fierté d’être de l’Ituri. Cette conviction ne date pas d’hier : elle l’accompagne depuis toujours, jusque dans sa famille. Un message simple et direct, dans la ligne de ses concerts pour la paix et l’unité.</p>
 <div class="cta" style="margin-top:0"><a class="btn" href="https://youtu.be/0q4nu_UOChA" target="_blank" rel="noopener">Écouter sur YouTube</a><a class="btn alt" href="#rejoindre">Proposer ton mot percutant</a></div>
 <figure class="quote">
@@ -234,6 +238,7 @@ footer.site{padding:40px 0 calc(40px + env(safe-area-inset-bottom,0))}
 <small>Extrait en kingwana, le swahili parlé en Ituri, traduit en français.</small>
 </blockquote>
 <p class="pl-txt">Dans « PROTOTYPE », MC Aka 47 rappelle que personne ne commence au sommet : on part d’en bas. Mais il ne suffit pas d’attendre son tour. La patience paie, dit-il, à condition d’agir avec intelligence, sinon l’attente finit en regrets. Un conseil direct aux jeunes artistes de l’Ituri : être patient, mais ne pas rester les bras croisés.</p>
+<div class="cta" style="margin-top:0"><a class="btn" href="https://youtu.be/61QPYV6KTJs" target="_blank" rel="noopener">Écouter sur YouTube</a></div>
 <figure class="quote">
 <span class="guill" aria-hidden="true">“</span>
 <p>L’amour de la patrie</p>
@@ -327,15 +332,16 @@ const ARTISTES = [
   ig:{n:599,u:"https://www.instagram.com/eldan.dorado"}, tt:{n:170200,u:"https://www.tiktok.com/@el_dan_dorado"}},
  {id:"saimon", nom:"Saimon Cornel", qui:"Bunia, rappeur, chanteur, compositeur et interprète", photo:1,
   bio:["Son public l’appelle « le Roi de la musique iturienne ».",
-       "Concert le 19 avril 2026, plus de 15 000 spectateurs selon la presse (les chiffres varient selon les médias). <span class='flag'>Lieu à vérifier</span> la source cite le « stade moderne de Kindia »."],
+       "Concert le 19 avril 2026, plus de 15 000 spectateurs selon la presse (les chiffres varient selon les médias). <span class='flag'>Lieu à vérifier</span> la source cite le « stade moderne de Kindia ».",
+       "Sa vidéo la plus vue sur YouTube est le visualiser de « Luyalu », avec Petit Fally (145 K au 18 décembre 2026). Son clip le plus vu : « S’ils savaient » (111 K)."],
   yt:{n:25300,u:"https://www.youtube.com/@saimoncornel9740"}, fb:{n:12000,u:"https://www.facebook.com/profile.php?id=61551068202051"},
   ig:{n:2185,u:"https://www.instagram.com/saimoncornel"}, tt:{n:209500,u:"https://www.tiktok.com/@saimoncornel01"}},
  {id:"lb3", nom:"LB3 Tate", qui:"LB3 Tate Gerero, chanteur, de Bunia, vit à Kinshasa", photo:2,
-  bio:["Beaucoup de mélomanes le considèrent comme la « légende » de la musique iturienne."],
+  bio:["Beaucoup de mélomanes le considèrent comme la « légende » de la musique iturienne. Son clip le plus vu sur YouTube : « Awa » (178 K au 18 décembre 2026)."],
   yt:{n:13300,u:"https://www.youtube.com/@LB3TATEGERERO"}, fb:{n:26000,u:"https://www.facebook.com/lb3tategerero"},
   ig:{n:9664,u:"https://www.instagram.com/lb3_tate"}, tt:{n:85900,u:"https://www.tiktok.com/@lb3tategerero"}},
  {id:"balca", nom:"Balca LS Sheguey", qui:"Bunia, rappeur, chanteur et écrivain", photo:3,
-  bio:["L’un des rappeurs qui se réclament parmi les meilleurs de Bunia. Invité au premier concert d’El Dan Dorado. Titre mis en avant : Si je savais."],
+  bio:["L’un des rappeurs qui se réclament parmi les meilleurs de Bunia. Invité au premier concert d’El Dan Dorado. Titre mis en avant : Si je savais. Son clip le plus vu sur YouTube : « Bale », avec Demba Nyama Mkali (282 K au 18 décembre 2026)."],
   yt:{n:23500,u:"https://www.youtube.com/@balcals9650"}, fb:{n:27000,u:"https://www.facebook.com/profile.php?id=100063856549720"},
   ig:{n:4863,u:"https://www.instagram.com/balcals_sheguey"}, tt:{n:28400,u:"https://www.tiktok.com/@balcalsshegueyofficiel",info:"relevé le 18 déc."}},
  {id:"soldat", nom:"Jeune Soldat", qui:"Bunia, rap", photo:4,
@@ -347,23 +353,31 @@ const ARTISTES = [
   yt:{n:12000,u:"https://www.youtube.com/@jirokamsofficiel"}, fb:{n:7100,u:"https://www.facebook.com/profile.php?id=100064590406345"},
   ig:{n:2000,u:"https://www.instagram.com/jiro_kams"}, tt:{n:122100,u:"https://www.tiktok.com/@jirokams"}},
  {id:"aka", nom:"MC Aka 47", qui:"Rappeur et chanteur congolais", photo:6,
-  bio:["Il annonce son album « I.S.N? (Ituri Sango Nini?) ». Son clip le plus vu, « Acha ba ile », dépasse 159 000 vues sur YouTube, devant « Allô Tâte » (avec Balca LS et DVD Player) et « Pata Haya We ». Autres titres : Nani, Tufelenge To (avec Cook Boy), Sikatai, Wasikiya je. Sur TikTok, il publie sous le nom « The Really BadMan »."],
+  bio:["Il annonce son album « I.S.N? (Ituri Sango Nini?) ». Son clip le plus vu, « Acha ba ile », dépasse 159 000 vues sur YouTube, devant « Pata Haya We ». Autres titres : Allô Tâte (avec Balca LS et DVD Player), Lelo Lelo, Tuko mu mbio, Nani, Ambulance, PROTOTYPE, Awa na Bunia (avec Jeune Soldat), et en audio Pita Oku (avec Jada Chris, 87 K), Tufelenge To (avec Cook Boy) et Sikatai. Sur TikTok, il publie sous le nom « The Really BadMan »."],
   yt:{n:11600,u:"https://www.youtube.com/@MCAKA47"}, fb:{n:178,u:"https://www.facebook.com/profile.php?id=61571896535600"},
   ig:{n:1154,u:"https://www.instagram.com/mc_aka47"}, tt:{n:67300,u:"https://www.tiktok.com/@badmanaka47"}, releve:"18 décembre 2026"}
 ];
 const CLIPS = [
- {t:"S’ils savaient", a:"Saimon Cornel", v:110000, vt:"110 K", d:"il y a 1 an"},
- {t:"Yaka (feat. Samarino)", a:"Balca LS Sheguey", v:104753, d:"il y a 1 an"},
- {t:"Miko Occupé", a:"Jiro Kams", v:87000, vt:"87 K", d:"il y a 1 an"},
- {t:"Bordure", a:"LB3 Tate", v:86000, vt:"86 K", d:"il y a 3 mois"},
- {t:"Njo si fa djé ?", a:"Jiro Kams", v:77000, vt:"77 K", d:"il y a 1 an"},
- {t:"Envoûtement (feat. Gaz Mawete)", a:"LB3 Tate", v:49000, vt:"49 K", d:"il y a 13 jours"},
- {t:"Mokonzi", a:"Jeune Soldat", v:29000, vt:"29 K", d:"il y a 3 mois"},
- {t:"J’suis mal (reprise)", a:"El Dan Dorado", v:16908, d:"il y a 4 ans"},
+ {t:"Bale (feat. Demba Nyama Mkali)", a:"Balca LS Sheguey", v:282000, vt:"282 K", d:"il y a 2 ans"},
+ {t:"Si je savais", a:"Balca LS Sheguey", v:209000, vt:"209 K", d:"il y a 1 an"},
+ {t:"Awa", a:"LB3 Tate", v:178000, vt:"178 K", d:"il y a 1 an"},
  {t:"Acha ba ile", a:"MC Aka 47", v:159000, vt:"159 K", d:"il y a 1 an"},
- {t:"Allô Tâte (feat. Balca LS et DVD Player, visualiser)", a:"MC Aka 47", v:82000, vt:"82 K", d:"il y a 1 an"},
+ {t:"S’ils savaient", a:"Saimon Cornel", v:111000, vt:"111 K", d:"il y a 1 an"},
+ {t:"Yaka (feat. Samarino)", a:"Balca LS Sheguey", v:105000, vt:"105 K", d:"il y a 1 an"},
+ {t:"Valide", a:"Saimon Cornel", v:100000, vt:"100 K", d:"il y a 3 mois"},
+ {t:"Maximal", a:"Saimon Cornel", v:95000, vt:"95 K", d:"il y a 1 an"},
+ {t:"Bordure", a:"LB3 Tate", v:89000, vt:"89 K", d:"il y a 3 mois"},
+ {t:"Miko Occupé", a:"Jiro Kams", v:87000, vt:"87 K", d:"il y a 1 an", r:"11 déc."},
+ {t:"Njo si fa djé ?", a:"Jiro Kams", v:77000, vt:"77 K", d:"il y a 1 an", r:"11 déc."},
+ {t:"Oooh B", a:"LB3 Tate", v:61000, vt:"61 K", d:"il y a 6 ans"},
+ {t:"Envoûtement (feat. Gaz Mawete)", a:"LB3 Tate", v:52000, vt:"52 K", d:"il y a 3 semaines"},
  {t:"Pata Haya We", a:"MC Aka 47", v:52000, vt:"52 K", d:"il y a 2 ans"},
- {t:"Nani", a:"MC Aka 47", v:28000, vt:"28 K", d:"il y a 3 ans"}
+ {t:"Mokonzi", a:"Jeune Soldat", v:29000, vt:"29 K", d:"il y a 3 mois", r:"11 déc."},
+ {t:"Nani", a:"MC Aka 47", v:28000, vt:"28 K", d:"il y a 3 ans"},
+ {t:"Ambulance", a:"MC Aka 47", v:28000, vt:"28 K", d:"il y a 4 ans"},
+ {t:"PROTOTYPE", a:"MC Aka 47", v:24000, vt:"24 K", d:"il y a 5 mois"},
+ {t:"Awa na Bunia (feat. Jeune Soldat)", a:"MC Aka 47", v:19000, vt:"19 K", d:"il y a 5 ans"},
+ {t:"J’suis mal (reprise)", a:"El Dan Dorado", v:16908, d:"il y a 4 ans", r:"11 déc."}
 ];
 
 const $ = id => document.getElementById(id);
@@ -403,7 +417,7 @@ $("tbl").innerHTML = `<thead><tr><th>Artiste</th><th>YouTube</th><th>Facebook</t
 const cmax = Math.max(...CLIPS.map(c => c.v));
 $("clipsl").innerHTML = [...CLIPS].sort((x,y) => y.v - x.v).map((c,i) => `<li><span class="n">${i+1}</span>
 <span class="ti">${c.t}</span><span class="v">${c.vt || c.v.toLocaleString("fr-FR")}</span>
-<span class="ar">${c.a} · <span class="d">${c.d}</span></span>
+<span class="ar">${c.a} · <span class="d">${c.d}${c.r ? " · relevé le " + c.r : ""}</span></span>
 <div class="bar"><i style="width:${c.v/cmax*100}%"></i></div></li>`).join("");
 
 /* Liens de navigation actifs */
