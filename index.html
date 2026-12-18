@@ -192,7 +192,7 @@ footer.site{padding:40px 0 calc(40px + env(safe-area-inset-bottom,0))}
 <section id="artistes"><div class="wrap">
 <div class="h2"><h2>Les artistes</h2><p>Six voix de Bunia et de l’Ituri, d’après la presse locale. Touchez un chiffre pour ouvrir le compte de l’artiste.</p></div>
 <div class="arts" id="arts"></div>
-<p class="note">Abonnés relevés le 11 décembre 2026, arrondis. Sources : La Voix de l’Ituri, Bunia Actualité, Canal Révélation, Kimfumu, iturionline.net.</p>
+<p class="note">Abonnés relevés le 11 décembre 2026 (Jeune Soldat : 18 décembre 2026), arrondis. Sources : La Voix de l’Ituri, Bunia Actualité, Canal Révélation, Kimfumu, iturionline.net.</p>
 </div></section>
 
 <section id="classement"><div class="wrap">
@@ -200,7 +200,7 @@ footer.site{padding:40px 0 calc(40px + env(safe-area-inset-bottom,0))}
 <div class="legend"><span><i class="c-tt"></i>TikTok</span><span><i class="c-fb"></i>Facebook</span><span><i class="c-yt"></i>YouTube</span><span><i class="c-ig"></i>Instagram</span></div>
 <ol class="rank" id="rank"></ol>
 <details class="tbl"><summary>Voir le tableau détaillé</summary><div class="scroll"><table id="tbl"></table></div></details>
-<p class="note">Chiffres relevés le <span class="date">11 décembre 2026</span>, arrondis. Pour Balca LS Sheguey, le compte TikTok relevé s’appelle « balca ls sheguey Fans » : tant que son caractère officiel n’est pas confirmé, ses 144,9 K abonnés ne comptent pas dans le total.</p>
+<p class="note">Chiffres relevés le <span class="date">11 décembre 2026</span>, arrondis (ceux de Jeune Soldat le 18 décembre 2026). Pour Balca LS Sheguey, le compte TikTok relevé s’appelle « balca ls sheguey Fans » : tant que son caractère officiel n’est pas confirmé, ses 144,9 K abonnés ne comptent pas dans le total.</p>
 </div></section>
 
 <section id="clips"><div class="wrap">
@@ -311,8 +311,8 @@ const ARTISTES = [
   ig:{n:4863,u:"https://www.instagram.com/balcals_sheguey"}, tt:{n:144900,u:"https://www.tiktok.com/@balcalssheguey",ok:false,info:"compte « Fans », à confirmer"}},
  {id:"soldat", nom:"Jeune Soldat", qui:"Bunia, rap", photo:4,
   bio:["Figure du rap de Bunia, connu pour son battle musical face à Saimon Cornel, le 23 février 2025. Le plus suivi sur Facebook."],
-  yt:{n:13900,u:"https://www.youtube.com/@jeunesoldatofficiel8651"}, fb:{n:42000,u:"https://www.facebook.com/profile.php?id=100064039835572"},
-  ig:{n:1794,u:"https://www.instagram.com/jeune_soldat_officiel"}, tt:{n:171400,u:"https://www.tiktok.com/@jeunesoldatofficiel"}},
+  yt:{n:14000,u:"https://www.youtube.com/@jeunesoldatofficiel8651"}, fb:{n:42000,u:"https://www.facebook.com/profile.php?id=100064039835572"},
+  ig:{n:1794,u:"https://www.instagram.com/jeune_soldat_officiel"}, tt:{n:173800,u:"https://www.tiktok.com/@jeunesoldatofficiel"}, releve:"18 décembre 2026"},
  {id:"jiro", nom:"Jiro Kams", qui:"Bunia, artiste musicien", photo:5,
   bio:["Jeune talent cité pour ses morceaux sans polémique ni clash. Invité au premier concert d’El Dan Dorado."],
   yt:{n:12000,u:"https://www.youtube.com/@jirokamsofficiel"}, fb:{n:7100,u:"https://www.facebook.com/profile.php?id=100064590406345"},
@@ -351,6 +351,7 @@ $("arts").innerHTML = ARTISTES.map(a => `<article class="art">
 <div class="bd"><h3>${a.nom}</h3><p class="who">${a.qui}</p>${a.bio.map(p => `<p>${p}</p>`).join("")}
 <div class="stats">${[["yt","YouTube"],["fb","Facebook"],["ig","Instagram"],["tt","TikTok"]].map(([k,l]) =>
  `<a href="${a[k].u}" target="_blank" rel="noopener"${a[k].ok === false ? ' class="warn"' : ''}><span>${l}${a[k].info ? " · " + a[k].info : ""}</span><b>${fmt(a[k].n)}</b></a>`).join("")}</div>
+${a.releve ? `<p class="note">Chiffres relevés le <span class="date">${a.releve}</span>.</p>` : ""}
 </div></article>`).join("");
 
 const max = ranked[0].total;
