@@ -210,7 +210,7 @@ footer.site{padding:40px 0 calc(40px + env(safe-area-inset-bottom,0))}
 </div></section>
 
 <section id="clips"><div class="wrap">
-<div class="h2"><h2>Les chiffres des clips</h2><p>Les clips les plus regardés sur YouTube, vues relevées le 11 décembre 2026, celles de MC Aka 47 le 18 décembre 2026 (YouTube arrondit certains chiffres).</p></div>
+<div class="h2"><h2>Les chiffres des clips</h2><p>Les clips les plus regardés sur YouTube, vues relevées le 18 décembre 2026 (le 11 décembre pour Jiro Kams, Jeune Soldat et El Dan Dorado). YouTube arrondit les chiffres. Les visualisers sont signalés, les audios ne sont pas classés. « Allô Tâte » est publié sur les chaînes de MC Aka 47 (82 K) et de Balca LS Sheguey (58 K) : nous ne comptons que la plus vue.</p></div>
 <ol class="clips" id="clipsl"></ol>
 </div></section>
 
@@ -327,15 +327,16 @@ const ARTISTES = [
   ig:{n:599,u:"https://www.instagram.com/eldan.dorado"}, tt:{n:170200,u:"https://www.tiktok.com/@el_dan_dorado"}},
  {id:"saimon", nom:"Saimon Cornel", qui:"Bunia, rappeur, chanteur, compositeur et interprète", photo:1,
   bio:["Son public l’appelle « le Roi de la musique iturienne ».",
-       "Concert le 19 avril 2026, plus de 15 000 spectateurs selon la presse (les chiffres varient selon les médias). <span class='flag'>Lieu à vérifier</span> la source cite le « stade moderne de Kindia »."],
+       "Concert le 19 avril 2026, plus de 15 000 spectateurs selon la presse (les chiffres varient selon les médias). <span class='flag'>Lieu à vérifier</span> la source cite le « stade moderne de Kindia ».",
+       "Sa vidéo la plus vue sur YouTube est le visualiser de « Luyalu », avec Petit Fally (145 K au 18 décembre 2026). Son clip le plus vu : « S’ils savaient » (111 K)."],
   yt:{n:25300,u:"https://www.youtube.com/@saimoncornel9740"}, fb:{n:12000,u:"https://www.facebook.com/profile.php?id=61551068202051"},
   ig:{n:2185,u:"https://www.instagram.com/saimoncornel"}, tt:{n:209500,u:"https://www.tiktok.com/@saimoncornel01"}},
  {id:"lb3", nom:"LB3 Tate", qui:"LB3 Tate Gerero, chanteur, de Bunia, vit à Kinshasa", photo:2,
-  bio:["Beaucoup de mélomanes le considèrent comme la « légende » de la musique iturienne."],
+  bio:["Beaucoup de mélomanes le considèrent comme la « légende » de la musique iturienne. Son clip le plus vu sur YouTube : « Awa » (178 K au 18 décembre 2026)."],
   yt:{n:13300,u:"https://www.youtube.com/@LB3TATEGERERO"}, fb:{n:26000,u:"https://www.facebook.com/lb3tategerero"},
   ig:{n:9664,u:"https://www.instagram.com/lb3_tate"}, tt:{n:85900,u:"https://www.tiktok.com/@lb3tategerero"}},
  {id:"balca", nom:"Balca LS Sheguey", qui:"Bunia, rappeur, chanteur et écrivain", photo:3,
-  bio:["L’un des rappeurs qui se réclament parmi les meilleurs de Bunia. Invité au premier concert d’El Dan Dorado. Titre mis en avant : Si je savais."],
+  bio:["L’un des rappeurs qui se réclament parmi les meilleurs de Bunia. Invité au premier concert d’El Dan Dorado. Titre mis en avant : Si je savais. Son clip le plus vu sur YouTube : « Bale », avec Demba Nyama Mkali (282 K au 18 décembre 2026)."],
   yt:{n:23500,u:"https://www.youtube.com/@balcals9650"}, fb:{n:27000,u:"https://www.facebook.com/profile.php?id=100063856549720"},
   ig:{n:4863,u:"https://www.instagram.com/balcals_sheguey"}, tt:{n:28400,u:"https://www.tiktok.com/@balcalsshegueyofficiel",info:"relevé le 18 déc."}},
  {id:"soldat", nom:"Jeune Soldat", qui:"Bunia, rap", photo:4,
@@ -352,18 +353,26 @@ const ARTISTES = [
   ig:{n:1154,u:"https://www.instagram.com/mc_aka47"}, tt:{n:67300,u:"https://www.tiktok.com/@badmanaka47"}, releve:"18 décembre 2026"}
 ];
 const CLIPS = [
- {t:"S’ils savaient", a:"Saimon Cornel", v:110000, vt:"110 K", d:"il y a 1 an"},
- {t:"Yaka (feat. Samarino)", a:"Balca LS Sheguey", v:104753, d:"il y a 1 an"},
- {t:"Miko Occupé", a:"Jiro Kams", v:87000, vt:"87 K", d:"il y a 1 an"},
- {t:"Bordure", a:"LB3 Tate", v:86000, vt:"86 K", d:"il y a 3 mois"},
- {t:"Njo si fa djé ?", a:"Jiro Kams", v:77000, vt:"77 K", d:"il y a 1 an"},
- {t:"Envoûtement (feat. Gaz Mawete)", a:"LB3 Tate", v:49000, vt:"49 K", d:"il y a 13 jours"},
- {t:"Mokonzi", a:"Jeune Soldat", v:29000, vt:"29 K", d:"il y a 3 mois"},
- {t:"J’suis mal (reprise)", a:"El Dan Dorado", v:16908, d:"il y a 4 ans"},
+ {t:"Bale (feat. Demba Nyama Mkali)", a:"Balca LS Sheguey", v:282000, vt:"282 K", d:"il y a 2 ans"},
+ {t:"Si je savais", a:"Balca LS Sheguey", v:209000, vt:"209 K", d:"il y a 1 an"},
+ {t:"Awa", a:"LB3 Tate", v:178000, vt:"178 K", d:"il y a 1 an"},
+ {t:"Bala Bala Remix (feat. King Hemely)", a:"Balca LS Sheguey", v:159000, vt:"159 K", d:"il y a 1 an"},
  {t:"Acha ba ile", a:"MC Aka 47", v:159000, vt:"159 K", d:"il y a 1 an"},
+ {t:"Luyalu (feat. Petit Fally, visualiser)", a:"Saimon Cornel", v:145000, vt:"145 K", d:"il y a 1 an"},
+ {t:"S’ils savaient", a:"Saimon Cornel", v:111000, vt:"111 K", d:"il y a 1 an"},
+ {t:"Yaka (feat. Samarino)", a:"Balca LS Sheguey", v:105000, vt:"105 K", d:"il y a 1 an"},
+ {t:"Valide", a:"Saimon Cornel", v:100000, vt:"100 K", d:"il y a 3 mois"},
+ {t:"Maximal", a:"Saimon Cornel", v:95000, vt:"95 K", d:"il y a 1 an"},
+ {t:"Bordure", a:"LB3 Tate", v:89000, vt:"89 K", d:"il y a 3 mois"},
+ {t:"Miko Occupé", a:"Jiro Kams", v:87000, vt:"87 K", d:"il y a 1 an", r:"11 déc."},
  {t:"Allô Tâte (feat. Balca LS et DVD Player, visualiser)", a:"MC Aka 47", v:82000, vt:"82 K", d:"il y a 1 an"},
+ {t:"Njo si fa djé ?", a:"Jiro Kams", v:77000, vt:"77 K", d:"il y a 1 an", r:"11 déc."},
+ {t:"Oooh B", a:"LB3 Tate", v:61000, vt:"61 K", d:"il y a 6 ans"},
+ {t:"Envoûtement (feat. Gaz Mawete)", a:"LB3 Tate", v:52000, vt:"52 K", d:"il y a 3 semaines"},
  {t:"Pata Haya We", a:"MC Aka 47", v:52000, vt:"52 K", d:"il y a 2 ans"},
- {t:"Nani", a:"MC Aka 47", v:28000, vt:"28 K", d:"il y a 3 ans"}
+ {t:"Mokonzi", a:"Jeune Soldat", v:29000, vt:"29 K", d:"il y a 3 mois", r:"11 déc."},
+ {t:"Nani", a:"MC Aka 47", v:28000, vt:"28 K", d:"il y a 3 ans"},
+ {t:"J’suis mal (reprise)", a:"El Dan Dorado", v:16908, d:"il y a 4 ans", r:"11 déc."}
 ];
 
 const $ = id => document.getElementById(id);
@@ -403,7 +412,7 @@ $("tbl").innerHTML = `<thead><tr><th>Artiste</th><th>YouTube</th><th>Facebook</t
 const cmax = Math.max(...CLIPS.map(c => c.v));
 $("clipsl").innerHTML = [...CLIPS].sort((x,y) => y.v - x.v).map((c,i) => `<li><span class="n">${i+1}</span>
 <span class="ti">${c.t}</span><span class="v">${c.vt || c.v.toLocaleString("fr-FR")}</span>
-<span class="ar">${c.a} · <span class="d">${c.d}</span></span>
+<span class="ar">${c.a} · <span class="d">${c.d}${c.r ? " · relevé le " + c.r : ""}</span></span>
 <div class="bar"><i style="width:${c.v/cmax*100}%"></i></div></li>`).join("");
 
 /* Liens de navigation actifs */
