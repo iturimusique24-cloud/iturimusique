@@ -119,6 +119,11 @@ th{color:var(--gris);font-weight:600;font-size:.8rem}
 .quote footer{font-size:.95rem;font-weight:600}
 .quote footer span{color:#0062c4}
 .pl-txt{max-width:62ch;margin:18px 0}
+.quote + .quote,.cta + .quote{margin-top:40px}
+.extrait{max-width:62ch;margin:18px 0 0;padding-left:14px;border-left:3px solid var(--blanc)}
+.extrait p{margin:0 0 6px}
+.extrait .kw{font-style:italic}
+.extrait small{opacity:.75}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 18px;background:#fff;color:#0b0b0b;font-weight:700;text-decoration:none;border:2px solid #fff;font-size:.95rem;cursor:pointer;font-family:inherit}
 .btn.alt{background:transparent;color:#fff}
 .btn:hover{background:var(--bleu);border-color:var(--bleu);color:#fff}
@@ -201,7 +206,7 @@ footer.site{padding:40px 0 calc(40px + env(safe-area-inset-bottom,0))}
 <div class="legend"><span><i class="c-tt"></i>TikTok</span><span><i class="c-fb"></i>Facebook</span><span><i class="c-yt"></i>YouTube</span><span><i class="c-ig"></i>Instagram</span></div>
 <ol class="rank" id="rank"></ol>
 <details class="tbl"><summary>Voir le tableau détaillé</summary><div class="scroll"><table id="tbl"></table></div></details>
-<p class="note">Chiffres relevés le <span class="date">11 décembre 2026</span>, arrondis (ceux de Jeune Soldat et MC Aka 47 le 18 décembre 2026). Pour Balca LS Sheguey, le compte TikTok relevé s’appelle « balca ls sheguey Fans » : tant que son caractère officiel n’est pas confirmé, ses 144,9 K abonnés ne comptent pas dans le total. Pour MC Aka 47, la page Facebook (178 abonnés) et le compte TikTok « The Really BadMan » (67,3 K), qui renvoie vers une autre chaîne YouTube, restent à confirmer et ne comptent pas dans le total.</p>
+<p class="note">Chiffres relevés le <span class="date">11 décembre 2026</span>, arrondis (ceux de Jeune Soldat et MC Aka 47 le 18 décembre 2026). Pour Balca LS Sheguey, le compte TikTok relevé s’appelle « balca ls sheguey Fans » : tant que son caractère officiel n’est pas confirmé, ses 144,9 K abonnés ne comptent pas dans le total.</p>
 </div></section>
 
 <section id="clips"><div class="wrap">
@@ -218,6 +223,17 @@ footer.site{padding:40px 0 calc(40px + env(safe-area-inset-bottom,0))}
 </figure>
 <p class="pl-txt">Dans « S’ils savaient », Saimon Cornel exprime sa fierté d’être de l’Ituri. Cette conviction ne date pas d’hier : elle l’accompagne depuis toujours, jusque dans sa famille. Un message simple et direct, dans la ligne de ses concerts pour la paix et l’unité.</p>
 <div class="cta" style="margin-top:0"><a class="btn" href="https://youtu.be/0q4nu_UOChA" target="_blank" rel="noopener">Écouter sur YouTube</a><a class="btn alt" href="#rejoindre">Proposer ton mot percutant</a></div>
+<figure class="quote">
+<span class="guill" aria-hidden="true">“</span>
+<p>Partir d’en bas pour viser le sommet</p>
+<footer><span>MC Aka 47</span>, « PROTOTYPE »</footer>
+</figure>
+<blockquote class="extrait">
+<p class="kw" lang="sw">« Lazima tuu aje tchini, mais ju yaku fika yulu fo ku kua na akili. »</p>
+<p>« Il faut toujours commencer en bas pour arriver au sommet, mais pour l’atteindre, il faut aussi de l’intelligence. »</p>
+<small>Extrait en kingwana, le swahili parlé en Ituri, traduit en français.</small>
+</blockquote>
+<p class="pl-txt">Dans « PROTOTYPE », MC Aka 47 rappelle que personne ne commence au sommet : on part d’en bas. Mais il ne suffit pas d’attendre son tour. La patience paie, dit-il, à condition d’agir avec intelligence, sinon l’attente finit en regrets. Un conseil direct aux jeunes artistes de l’Ituri : être patient, mais ne pas rester les bras croisés.</p>
 </div></section>
 
 <section id="interviews"><div class="wrap">
@@ -319,10 +335,9 @@ const ARTISTES = [
   yt:{n:12000,u:"https://www.youtube.com/@jirokamsofficiel"}, fb:{n:7100,u:"https://www.facebook.com/profile.php?id=100064590406345"},
   ig:{n:2000,u:"https://www.instagram.com/jiro_kams"}, tt:{n:122100,u:"https://www.tiktok.com/@jirokams"}},
  {id:"aka", nom:"MC Aka 47", qui:"Rappeur et chanteur congolais", photo:6,
-  bio:["Il annonce son album « I.S.N? (Ituri Sango Nini?) ». Son clip « Pata Haya We » a dépassé 3 300 vues. Autres titres : Tufelenge To (avec Cook Boy), Sikatai, Wasikiya je.",
-       "<span class='flag'>À confirmer</span> la page Facebook relevée (178 abonnés) et le compte TikTok « The Really BadMan », qui renvoie vers une autre chaîne YouTube. Ils ne comptent pas dans son total."],
-  yt:{n:11600,u:"https://www.youtube.com/@MCAKA47"}, fb:{n:178,u:"https://www.facebook.com/profile.php?id=61571896535600",ok:false,info:"à confirmer"},
-  ig:{n:1154,u:"https://www.instagram.com/mc_aka47"}, tt:{n:67300,u:"https://www.tiktok.com/@badmanaka47",ok:false,info:"à confirmer"}, releve:"18 décembre 2026"}
+  bio:["Il annonce son album « I.S.N? (Ituri Sango Nini?) ». Son clip le plus vu, « Acha ba ile », dépasse 159 000 vues sur YouTube, devant « Allô Tâte » (avec Balca LS et DVD Player) et « Pata Haya We ». Autres titres : Nani, Tufelenge To (avec Cook Boy), Sikatai, Wasikiya je. Sur TikTok, il publie sous le nom « The Really BadMan »."],
+  yt:{n:11600,u:"https://www.youtube.com/@MCAKA47"}, fb:{n:178,u:"https://www.facebook.com/profile.php?id=61571896535600"},
+  ig:{n:1154,u:"https://www.instagram.com/mc_aka47"}, tt:{n:67300,u:"https://www.tiktok.com/@badmanaka47"}, releve:"18 décembre 2026"}
 ];
 const CLIPS = [
  {t:"S’ils savaient", a:"Saimon Cornel", v:110000, vt:"110 K", d:"il y a 1 an"},
@@ -333,8 +348,10 @@ const CLIPS = [
  {t:"Envoûtement (feat. Gaz Mawete)", a:"LB3 Tate", v:49000, vt:"49 K", d:"il y a 13 jours"},
  {t:"Mokonzi", a:"Jeune Soldat", v:29000, vt:"29 K", d:"il y a 3 mois"},
  {t:"J’suis mal (reprise)", a:"El Dan Dorado", v:16908, d:"il y a 4 ans"},
- {t:"Sikatai (feat. Demba Nyama Mkali, audio)", a:"MC Aka 47", v:19000, vt:"19 K", d:"il y a 10 mois"},
- {t:"Wasikiya je", a:"MC Aka 47", v:8400, vt:"8,4 K", d:"il y a 4 ans"}
+ {t:"Acha ba ile", a:"MC Aka 47", v:159000, vt:"159 K", d:"il y a 1 an"},
+ {t:"Allô Tâte (feat. Balca LS et DVD Player, visualiser)", a:"MC Aka 47", v:82000, vt:"82 K", d:"il y a 1 an"},
+ {t:"Pata Haya We", a:"MC Aka 47", v:52000, vt:"52 K", d:"il y a 2 ans"},
+ {t:"Nani", a:"MC Aka 47", v:28000, vt:"28 K", d:"il y a 3 ans"}
 ];
 
 const $ = id => document.getElementById(id);
