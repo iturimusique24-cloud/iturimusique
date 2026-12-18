@@ -198,7 +198,7 @@ footer.site{padding:40px 0 calc(40px + env(safe-area-inset-bottom,0))}
 <section id="artistes"><div class="wrap">
 <div class="h2"><h2>Les artistes</h2><p>Sept voix de Bunia et de l’Ituri, d’après la presse locale et les comptes publics des artistes. Touchez un chiffre pour ouvrir le compte de l’artiste.</p></div>
 <div class="arts" id="arts"></div>
-<p class="note">Abonnés relevés le 11 décembre 2026 (Jeune Soldat et MC Aka 47 : 18 décembre 2026), arrondis. Sources : La Voix de l’Ituri, Bunia Actualité, Canal Révélation, Kimfumu, iturionline.net.</p>
+<p class="note">Abonnés relevés le 11 décembre 2026 (Jeune Soldat, MC Aka 47 et le TikTok de Balca LS Sheguey : 18 décembre 2026), arrondis. Sources : La Voix de l’Ituri, Bunia Actualité, Canal Révélation, Kimfumu, iturionline.net.</p>
 </div></section>
 
 <section id="classement"><div class="wrap">
@@ -206,7 +206,7 @@ footer.site{padding:40px 0 calc(40px + env(safe-area-inset-bottom,0))}
 <div class="legend"><span><i class="c-tt"></i>TikTok</span><span><i class="c-fb"></i>Facebook</span><span><i class="c-yt"></i>YouTube</span><span><i class="c-ig"></i>Instagram</span></div>
 <ol class="rank" id="rank"></ol>
 <details class="tbl"><summary>Voir le tableau détaillé</summary><div class="scroll"><table id="tbl"></table></div></details>
-<p class="note">Chiffres relevés le <span class="date">11 décembre 2026</span>, arrondis (ceux de Jeune Soldat et MC Aka 47 le 18 décembre 2026). Pour Balca LS Sheguey, le compte TikTok relevé s’appelle « balca ls sheguey Fans » : tant que son caractère officiel n’est pas confirmé, ses 144,9 K abonnés ne comptent pas dans le total.</p>
+<p class="note">Chiffres relevés le <span class="date">11 décembre 2026</span>, arrondis (ceux de Jeune Soldat et MC Aka 47, et le TikTok officiel de Balca LS Sheguey, le 18 décembre 2026).</p>
 </div></section>
 
 <section id="clips"><div class="wrap">
@@ -337,7 +337,7 @@ const ARTISTES = [
  {id:"balca", nom:"Balca LS Sheguey", qui:"Bunia, rappeur, chanteur et écrivain", photo:3,
   bio:["L’un des rappeurs qui se réclament parmi les meilleurs de Bunia. Invité au premier concert d’El Dan Dorado. Titre mis en avant : Si je savais."],
   yt:{n:23500,u:"https://www.youtube.com/@balcals9650"}, fb:{n:27000,u:"https://www.facebook.com/profile.php?id=100063856549720"},
-  ig:{n:4863,u:"https://www.instagram.com/balcals_sheguey"}, tt:{n:144900,u:"https://www.tiktok.com/@balcalssheguey",ok:false,info:"compte « Fans », à confirmer"}},
+  ig:{n:4863,u:"https://www.instagram.com/balcals_sheguey"}, tt:{n:28400,u:"https://www.tiktok.com/@balcalsshegueyofficiel",info:"relevé le 18 déc."}},
  {id:"soldat", nom:"Jeune Soldat", qui:"Bunia, rap", photo:4,
   bio:["Figure du rap de Bunia, connu pour son battle musical face à Saimon Cornel, le 23 février 2025. Le plus suivi sur Facebook."],
   yt:{n:14000,u:"https://www.youtube.com/@jeunesoldatofficiel8651"}, fb:{n:42000,u:"https://www.facebook.com/profile.php?id=100064039835572"},
@@ -395,7 +395,7 @@ const max = ranked[0].total;
 $("rank").innerHTML = ranked.map((a,i) => `<li><span class="n">${i+1}</span>
 <div class="t"><b>${a.nom}</b><strong>${K(a.total)}</strong></div>
 <div class="bar" role="img" aria-label="${NET.map(([k,l]) => l + " " + fmt(a[k].n)).join(", ")}">${NET.filter(([k]) => a[k].ok !== false).map(([k]) => `<i class="c-${k}" style="width:${a[k].n/max*100}%"></i>`).join("")}</div>
-${NET.some(([k]) => a[k].ok === false) ? `<small>Sans ${NET.filter(([k]) => a[k].ok === false).map(([k,l]) => (a.id === "balca" && k === "tt" ? "le compte TikTok « Fans »" : "le compte " + l) + " non confirmé (" + fmt(a[k].n) + ")").join(" ni ")}.</small>` : ""}</li>`).join("");
+${NET.some(([k]) => a[k].ok === false) ? `<small>Sans ${NET.filter(([k]) => a[k].ok === false).map(([k,l]) => "le compte " + l + " non confirmé (" + fmt(a[k].n) + ")").join(" ni ")}.</small>` : ""}</li>`).join("");
 
 $("tbl").innerHTML = `<thead><tr><th>Artiste</th><th>YouTube</th><th>Facebook</th><th>Instagram</th><th>TikTok</th><th>Total</th></tr></thead><tbody>` +
  ranked.map(a => `<tr><td>${a.nom}</td>${["yt","fb","ig","tt"].map(k => `<td>${fmt(a[k].n)}${a[k].ok === false ? " *" : ""}</td>`).join("")}<td><strong>${K(a.total)}</strong></td></tr>`).join("") + `</tbody>`;
