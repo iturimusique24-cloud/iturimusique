@@ -159,13 +159,24 @@ th{color:var(--gris);font-weight:600;font-size:.8rem}
 .rules li{margin-bottom:6px}
 .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
 
-/* Sommaire de l’accueil */
-.menu{display:grid;gap:1px;background:var(--trait);border:1px solid var(--trait);margin:22px 0 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
-.menu a{background:var(--noir);text-decoration:none;padding:16px 14px;min-height:44px;display:block}
-.menu a:hover{background:#151515}
-.menu b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;font-size:1.5rem;line-height:1.1}
-.menu b::after{content:" →"}
-.menu span{font-size:.85rem;color:var(--gris)}
+/* Accueil : le top 3 de chaque rubrique */
+.apercus{display:grid;gap:18px;margin:28px 0 40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.ap{background:var(--beton);border:1px solid var(--trait);padding:18px 16px;display:flex;flex-direction:column;gap:12px}
+.ap h2{font-size:1.6rem}
+.ap ol{list-style:none;margin:0;padding:0}
+.ap li{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:2px 10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--trait)}
+.ap li:last-child{border-bottom:0}
+.ap .n{font-family:Anton,Impact,sans-serif;font-size:1.4rem;line-height:1;color:var(--gris)}
+.ap .nm{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:1.15rem;line-height:1.1;color:var(--bleu)}
+.ap .nm small{display:block;font-family:Inter,sans-serif;text-transform:none;font-size:.8rem;color:#ddd}
+.ap .v{font-family:Anton,Impact,sans-serif;font-size:1.25rem}
+.ap .ph{display:flex;align-items:center;gap:10px}
+.ap .ph img{width:44px;height:44px;object-fit:cover;object-position:50% 15%;filter:grayscale(1);flex:none}
+.ap .mot{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:1.2rem;line-height:1.1;margin:0}
+.ap .mot small{display:block;font-family:Inter,sans-serif;text-transform:none;font-size:.82rem;margin-top:3px;color:var(--gris)}
+.ap .mot small b{color:var(--bleu);font-weight:600}
+.ap p{margin:0;color:#ddd;font-size:.95rem}
+.ap .liens{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
 .suite{margin:32px 0 0}
 
 /* Sous-rubriques */
@@ -206,13 +217,7 @@ footer.site{padding:40px 0 calc(40px + env(safe-area-inset-bottom,0))}
 <div class="wrap intro" id="intro">
 <p><strong>I Musique, c’est Ituri Musique.</strong> Les chiffres, clips et messages des artistes de la province étaient dispersés entre Facebook, YouTube, Instagram et TikTok. Ici, tout est réuni au même endroit, avec la date de chaque relevé.</p>
 <div class="figs" id="figs"></div>
-<nav class="menu" aria-label="Choisir une rubrique">
-<a href="#artistes"><b>Artistes</b><span>Les sept artistes et leurs comptes</span></a>
-<a href="#classement"><b>Chiffres</b><span>Classement des abonnés et vues des clips</span></a>
-<a href="#mots"><b>Mots percutants</b><span>Une phrase forte, expliquée</span></a>
-<a href="#quiz"><b>Quiz</b><span>Dix questions sur la scène de l’Ituri</span></a>
-<a href="#rejoindre"><b>Rejoindre</b><span>Pour les artistes, et les interviews</span></a>
-</nav>
+<div class="apercus" id="apercus"></div>
 </div>
 
 <main>
@@ -456,6 +461,17 @@ $("clipsl").innerHTML = [...CLIPS].sort((x,y) => y.v - x.v).map((c,i) => `<li><s
 <span class="ti">${c.t}</span><span class="v">${c.vt || c.v.toLocaleString("fr-FR")}</span>
 <span class="ar">${c.a} · <span class="d">${c.d}${c.r ? " · relevé le " + c.r : ""}</span></span>
 <div class="bar"><i style="width:${c.v/cmax*100}%"></i></div></li>`).join("");
+
+/* Accueil : on découvre déjà le top 3 de chaque rubrique */
+const voir = (h, t) => `<a class="btn alt" href="${h}">${t} →</a>`;
+const mots = [...document.querySelectorAll("#mots .quote")].slice(0, 3).map(q => [q.querySelector("p").textContent, q.querySelector("footer").innerHTML]);
+$("apercus").innerHTML = [
+ `<div class="ap"><h2>Top 3 des artistes</h2><ol>${ranked.slice(0, 3).map((a,i) => `<li><span class="n">${i+1}</span><span class="ph"><img src="${PHOTOS[a.photo]}" alt="" loading="lazy"><span class="nm">${a.nom}</span></span><span class="v">${K(a.total)}</span></li>`).join("")}</ol><p>Total des abonnés sur les comptes officiels.</p><div class="liens">${voir("#artistes","Voir les artistes")}${voir("#classement","Tout le classement")}</div></div>`,
+ `<div class="ap"><h2>Top 3 des clips</h2><ol>${[...CLIPS].sort((x,y) => y.v - x.v).slice(0, 3).map((c,i) => `<li><span class="n">${i+1}</span><span class="nm">${c.t}<small>${c.a}</small></span><span class="v">${c.vt || c.v.toLocaleString("fr-FR")}</span></li>`).join("")}</ol><p>Vues YouTube.</p><div class="liens">${voir("#clips","Tous les clips")}</div></div>`,
+ `<div class="ap"><h2>Mots percutants</h2><ol>${mots.map(([m,f],i) => `<li><span class="n">${i+1}</span><p class="mot">${m}<small>${f.replace("<span>","<b>").replace("</span>","</b>")}</small></p></li>`).join("")}</ol><div class="liens">${voir("#mots","Lire les explications")}</div></div>`,
+ `<div class="ap"><h2>Le quiz</h2><p>Dix questions sur la scène de l’Ituri, tirées des chiffres de ce blog.</p><div class="liens">${voir("#quiz","Jouer")}</div></div>`,
+ `<div class="ap"><h2>Rejoindre</h2><p>Tu es artiste de l’Ituri ? Envoie ta fiche, et réponds bientôt à nos interviews.</p><div class="liens">${voir("#rejoindre","Rejoindre I Musique")}</div></div>`
+].join("");
 
 /* Rubriques : une seule rubrique visible à la fois */
 const RUB = {artistes:["artistes"], classement:["classement","clips"], mots:["mots"], quiz:["quiz"], rejoindre:["rejoindre","interviews"]};
