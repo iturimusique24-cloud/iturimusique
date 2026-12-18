@@ -262,7 +262,7 @@ footer.site{padding:40px 0 calc(40px + env(safe-area-inset-bottom,0))}
 <section id="artistes"><div class="wrap">
 <div class="h2"><h2>Les artistes</h2><p>Huit voix de Bunia et de l’Ituri, d’après la presse locale et les comptes publics des artistes. Touchez un chiffre pour ouvrir le compte de l’artiste.</p></div>
 <div class="arts" id="arts"></div>
-<p class="note">Abonnés relevés le 11 décembre 2026 (Jeune Soldat, MC Aka 47 et le TikTok de Balca LS Sheguey : 18 décembre 2026 ; Chris Weezy OG : 19 décembre 2026), arrondis. Sources : La Voix de l’Ituri, Bunia Actualité, Canal Révélation, Kimfumu, iturionline.net.</p>
+<p class="note">Abonnés relevés le 11 décembre 2026 (Jeune Soldat, MC Aka 47 et le TikTok de Balca LS Sheguey : 18 décembre 2026 ; Chris Weezy OG, Jiro Kams, LB3 Tate et Saimon Cornel hors Facebook : 19 décembre 2026), arrondis. Sources : La Voix de l’Ituri, Bunia Actualité, Canal Révélation, Kimfumu, iturionline.net.</p>
 </div></section>
 
 <section id="classement"><div class="wrap">
@@ -271,11 +271,11 @@ footer.site{padding:40px 0 calc(40px + env(safe-area-inset-bottom,0))}
 <div class="legend"><span><i class="c-tt"></i>TikTok</span><span><i class="c-fb"></i>Facebook</span><span><i class="c-yt"></i>YouTube</span><span><i class="c-ig"></i>Instagram</span></div>
 <ol class="rank" id="rank"></ol>
 <details class="tbl"><summary>Voir le tableau détaillé</summary><div class="scroll"><table id="tbl"></table></div></details>
-<p class="note">Chiffres relevés le <span class="date">11 décembre 2026</span>, arrondis (ceux de Jeune Soldat et MC Aka 47, et le TikTok officiel de Balca LS Sheguey, le 18 décembre 2026 ; ceux de Chris Weezy OG, le 19 décembre 2026).</p>
+<p class="note">Chiffres relevés le <span class="date">11 décembre 2026</span>, arrondis (ceux de Jeune Soldat et MC Aka 47, et le TikTok officiel de Balca LS Sheguey, le 18 décembre 2026 ; ceux de Chris Weezy OG, Jiro Kams, LB3 Tate et Saimon Cornel, hors Facebook pour ce dernier, le 19 décembre 2026).</p>
 </div></section>
 
 <section id="clips" data-rub="classement"><div class="wrap">
-<div class="h2"><h2>Les chiffres des clips</h2><p class="sous">Dans cette rubrique : <a href="#classement">Abonnés</a> <a href="#clips">Clips</a></p><p>Les clips les plus regardés sur YouTube, vues relevées le 18 décembre 2026 (le 11 décembre pour Jiro Kams, Jeune Soldat et El Dan Dorado, le 19 décembre pour Chris Weezy OG). YouTube arrondit les chiffres. Seuls les clips sont classés : les audios, visualisers, vidéos lyrics et remix sans clip n’y figurent pas.</p></div>
+<div class="h2"><h2>Les chiffres des clips</h2><p class="sous">Dans cette rubrique : <a href="#classement">Abonnés</a> <a href="#clips">Clips</a></p><p>Les clips les plus regardés sur YouTube, vues relevées le 18 décembre 2026 (le 11 décembre pour Jiro Kams, Jeune Soldat et El Dan Dorado, le 19 décembre pour Chris Weezy OG et les deux derniers clips de Jiro Kams). YouTube arrondit les chiffres. Seuls les clips sont classés : les audios, visualisers, vidéos lyrics et remix sans clip n’y figurent pas.</p></div>
 <ol class="clips" id="clipsl"></ol>
 </div></section>
 
@@ -417,12 +417,12 @@ const ARTISTES = [
   bio:["Son public l’appelle « le Roi de la musique iturienne ».",
        "Concert le 19 avril 2026, plus de 15 000 spectateurs selon la presse (les chiffres varient selon les médias). <span class='flag'>Lieu à vérifier</span> la source cite le « stade moderne de Kindia ».",
        "Sa vidéo la plus vue sur YouTube est le visualiser de « Luyalu », avec Petit Fally (145 K au 18 décembre 2026). Son clip le plus vu : « S’ils savaient » (111 K)."],
-  yt:{n:25300,u:"https://www.youtube.com/@saimoncornel9740"}, fb:{n:12000,u:"https://www.facebook.com/profile.php?id=61551068202051"},
-  ig:{n:2185,u:"https://www.instagram.com/saimoncornel"}, tt:{n:209500,u:"https://www.tiktok.com/@saimoncornel01"}},
+  yt:{n:25400,u:"https://www.youtube.com/@saimoncornel9740"}, fb:{n:12000,u:"https://www.facebook.com/profile.php?id=61551068202051",info:"relevé le 11 déc."},
+  ig:{n:2187,u:"https://www.instagram.com/saimoncornel"}, tt:{n:210800,u:"https://www.tiktok.com/@saimoncornel01"}, releve:"19 décembre 2026"},
  {id:"lb3", nom:"LB3 Tate", qui:"LB3 Tate Gerero, chanteur, de Bunia, vit à Kinshasa", photo:2,
   bio:["Beaucoup de mélomanes le considèrent comme la « légende » de la musique iturienne. Son clip le plus vu sur YouTube : « Awa » (178 K au 18 décembre 2026)."],
-  yt:{n:13300,u:"https://www.youtube.com/@LB3TATEGERERO"}, fb:{n:26000,u:"https://www.facebook.com/lb3tategerero"},
-  ig:{n:9664,u:"https://www.instagram.com/lb3_tate"}, tt:{n:85900,u:"https://www.tiktok.com/@lb3tategerero"}},
+  yt:{n:13400,u:"https://www.youtube.com/@LB3TATEGERERO"}, fb:{n:26000,u:"https://www.facebook.com/lb3tategerero"},
+  ig:{n:9648,u:"https://www.instagram.com/lb3_tate"}, tt:{n:86100,u:"https://www.tiktok.com/@lb3tategerero"}, releve:"19 décembre 2026"},
  {id:"balca", nom:"Balca LS Sheguey", qui:"Bunia, rappeur, chanteur et écrivain", photo:3,
   bio:["L’un des rappeurs qui se réclament parmi les meilleurs de Bunia. Invité au premier concert d’El Dan Dorado. Titre mis en avant : Si je savais. Son clip le plus vu sur YouTube : « Bale », avec Demba Nyama Mkali (282 K au 18 décembre 2026)."],
   yt:{n:23500,u:"https://www.youtube.com/@balcals9650"}, fb:{n:27000,u:"https://www.facebook.com/profile.php?id=100063856549720"},
@@ -433,8 +433,8 @@ const ARTISTES = [
   ig:{n:1794,u:"https://www.instagram.com/jeune_soldat_officiel"}, tt:{n:173800,u:"https://www.tiktok.com/@jeunesoldatofficiel"}, releve:"18 décembre 2026"},
  {id:"jiro", nom:"Jiro Kams", qui:"Bunia, artiste musicien", photo:5,
   bio:["Jeune talent cité pour ses morceaux sans polémique ni clash. Invité au premier concert d’El Dan Dorado."],
-  yt:{n:12000,u:"https://www.youtube.com/@jirokamsofficiel"}, fb:{n:7100,u:"https://www.facebook.com/profile.php?id=100064590406345"},
-  ig:{n:2000,u:"https://www.instagram.com/jiro_kams"}, tt:{n:122100,u:"https://www.tiktok.com/@jirokams"}},
+  yt:{n:12100,u:"https://www.youtube.com/@jirokamsofficiel"}, fb:{n:7300,u:"https://www.facebook.com/profile.php?id=100064590406345"},
+  ig:{n:2017,u:"https://www.instagram.com/jiro_kams"}, tt:{n:122900,u:"https://www.tiktok.com/@jirokams"}, releve:"19 décembre 2026"},
  {id:"aka", nom:"MC Aka 47", qui:"Rappeur et chanteur congolais", photo:6,
   bio:["Il annonce son album « I.S.N? (Ituri Sango Nini?) ». Son clip le plus vu, « Acha ba ile », dépasse 159 000 vues sur YouTube, devant « Pata Haya We ». Autres titres : Allô Tâte (avec Balca LS et DVD Player), Lelo Lelo, Tuko mu mbio, Nani, Ambulance, PROTOTYPE, Awa na Bunia (avec Jeune Soldat), et en audio Pita Oku (avec Jada Chris, 87 K), Tufelenge To (avec Cook Boy) et Sikatai. Sur TikTok, il publie sous le nom « The Really BadMan »."],
   yt:{n:11600,u:"https://www.youtube.com/@MCAKA47"}, fb:{n:178,u:"https://www.facebook.com/profile.php?id=61571896535600"},
@@ -443,7 +443,7 @@ const ARTISTES = [
   bio:["Surnommé « Kongatchai » et « Ituboy ». Son clip le plus vu sur YouTube : « IVITU » (63 K au 19 décembre 2026).",
        "Concert annoncé : la fête de Noël, le 25 décembre 2026 à Lodjo, d’après l’affiche publiée sur son TikTok."],
   yt:{n:8730,u:"https://www.youtube.com/@ChrisWeezyOG"}, fb:{n:8500,u:"https://www.facebook.com/chriskamuena.tshisekedi.5"},
-  ig:{n:0,u:"",aucun:true}, tt:{n:131900,u:"https://www.tiktok.com/@chrisweezyog"}, releve:"19 décembre 2026"}
+  ig:{n:749,u:"https://www.instagram.com/chris_weezy_og"}, tt:{n:131900,u:"https://www.tiktok.com/@chrisweezyog"}, releve:"19 décembre 2026"}
 ];
 const CLIPS = [
  {t:"Bale (feat. Demba Nyama Mkali)", a:"Balca LS Sheguey", v:282000, vt:"282 K", d:"il y a 2 ans"},
@@ -457,6 +457,8 @@ const CLIPS = [
  {t:"Bordure", a:"LB3 Tate", v:89000, vt:"89 K", d:"il y a 3 mois"},
  {t:"Miko Occupé", a:"Jiro Kams", v:87000, vt:"87 K", d:"il y a 1 an", r:"11 déc."},
  {t:"Njo si fa djé ?", a:"Jiro Kams", v:77000, vt:"77 K", d:"il y a 1 an", r:"11 déc."},
+ {t:"Balle à Terre (feat. Joelike)", a:"Jiro Kams", v:53000, vt:"53 K", d:"il y a 5 mois", r:"19 déc."},
+ {t:"Technique", a:"Jiro Kams", v:27000, vt:"27 K", d:"il y a 1 mois", r:"19 déc."},
  {t:"Oooh B", a:"LB3 Tate", v:61000, vt:"61 K", d:"il y a 6 ans"},
  {t:"Envoûtement (feat. Gaz Mawete)", a:"LB3 Tate", v:52000, vt:"52 K", d:"il y a 3 semaines", s:"2026-11-27"},
  {t:"Pata Haya We", a:"MC Aka 47", v:52000, vt:"52 K", d:"il y a 2 ans"},
